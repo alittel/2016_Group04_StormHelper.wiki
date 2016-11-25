@@ -6,3 +6,5 @@ This plugin will help you as a citizen decide where it is safe to go in times of
 It will calculate both a safe place and the best way to get there depending on your means of travel.
 The plugin includes a possibility to report different kinds of road blockages to help your fellow citizens.
 
+The route will be calculated by current and previous weather conditions and their (possible) influence on the environment, closest distance to a (chosen) safe place, means of transport and user input of blockages.
+
