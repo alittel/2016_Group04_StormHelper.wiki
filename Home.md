@@ -7,4 +7,3 @@ It will calculate both a safe place and the best way to get there depending on y
 The plugin includes a possibility to report different kinds of road blockages to help your fellow citizens.
 
 The route will be calculated by current and previous weather conditions and their (possible) influence on the environment, closest distance to a (chosen) safe place, means of transport and user input of blockages.
-
