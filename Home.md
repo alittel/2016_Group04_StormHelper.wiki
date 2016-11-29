@@ -1,6 +1,6 @@
 # Storm Escape
 
-## Welcome to the Wiki of the Storm Escape plugin for QGIS
+## Welcome to the Wiki of the Storm Helper plugin for QGIS
 ### by Anna Littel and Raphael Sulzer
 
 
