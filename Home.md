@@ -12,5 +12,4 @@ The plugin includes a possibility to report different kinds of road blockages to
 
 The route will be calculated by current and previous weather conditions and their (possible) influence on the environment, closest distance to a (chosen) safe place, means of transport and user input of blockages.
 
-![](https://picload.org/image/rarprgrc/bildschirmfoto2016-11-29um18.0.png)
 ![](https://img1.picload.org/image/rarlcppr/img_3367.jpg)
