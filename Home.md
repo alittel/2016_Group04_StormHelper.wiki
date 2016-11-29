@@ -1,4 +1,4 @@
-Welcome to the wiki!
+Welcome to the Wiki of the Storm Escape plugin for QGIS
 
 What if there is a storm in your city. Where can you go? But more importantly, how can you get there?
 
