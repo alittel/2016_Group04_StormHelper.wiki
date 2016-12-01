@@ -6,3 +6,5 @@ Explanation of the GUI concept, using sketches and diagrams
 Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
 
 ![](https://picload.org/image/rarprgrc/bildschirmfoto2016-11-29um18.0.png)
+
+![](https://picload.org/image/radddlci/draftui1.png)
